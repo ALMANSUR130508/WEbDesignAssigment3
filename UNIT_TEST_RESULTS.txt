@@ -1,0 +1,50 @@
+
+> portfolio-client@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: API returns parsed data
+ok 1 - API returns parsed data
+  ---
+  duration_ms: 25.269066
+  type: 'test'
+  ...
+# Subtest: API sends authorization and JSON body
+ok 2 - API sends authorization and JSON body
+  ---
+  duration_ms: 0.659147
+  type: 'test'
+  ...
+# Subtest: API exposes HTTP errors
+ok 3 - API exposes HTTP errors
+  ---
+  duration_ms: 0.859781
+  type: 'test'
+  ...
+# Subtest: SignUp rejects short password
+ok 4 - SignUp rejects short password
+  ---
+  duration_ms: 0.728362
+  type: 'test'
+  ...
+# Subtest: SignUp rejects mismatch
+ok 5 - SignUp rejects mismatch
+  ---
+  duration_ms: 0.234374
+  type: 'test'
+  ...
+# Subtest: SignUp accepts matching password
+ok 6 - SignUp accepts matching password
+  ---
+  duration_ms: 0.101403
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 90.717764
